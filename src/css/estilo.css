@@ -1,0 +1,32 @@
+:root{
+    --azul: #2798F5
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    color:var(--azul)
+}
+
+.logo{
+    font-family: 'Times New Roman', Times, serif;
+    color: orange;
+}
+
+.texto{
+    font-family: 'Times New Roman', Times, serif;
+    color: orange;
+    align-items: center;
+}
+
+.titulo.principal{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.card.bebe{
+    border-radius: 25px;
+}
