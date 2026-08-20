@@ -1,5 +1,5 @@
 :root{
-    --azul: #2798F5
+    --azul: #2798F5;
 }
 
 *{
@@ -8,13 +8,18 @@
     box-sizing: border-box;
 }
 
-header {
-    color:var(--azul)
+header{
+    background-color: var(--azul);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.logo{
+
+#logo{
     font-family: 'Times New Roman', Times, serif;
-    color: orange;
+    color: black;
 }
 
 .texto{
@@ -23,10 +28,68 @@ header {
     align-items: center;
 }
 
-.titulo.principal{
+#titulo-principal{
     font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-bottom: 30px;
 }
 
-.card.bebe{
+.container-cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-bebe{
     border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    border: 2px solid var(--azul);
+    transition: 0.3s;
+    width: 300px;
+    height: 320px;
+    gap: 10px;
+}
+
+.card-bebe img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.preco{
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+}
+
+.btn-comprar{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--azul);
+    color: white;
+    cursor: pointer;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
+    background-image: url("assets/bebes.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+footer{
+    background-color: var(--azul);
+    text-align: center;
+    padding: 20px;
 }
